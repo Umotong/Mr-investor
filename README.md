@@ -1,51 +1,55 @@
-# Study SMART  
+Study Planner
 
-A web application to help students and self learners organize their learning goals and schedule study sessions.
+A simple and effective Study Planner application designed to help students organize their study schedules, track subjects, and manage time efficiently.
 
-## About 📝
+🧠 Features
 
-Study Smart is made to help users manage their learning schedules and set specific, targeted goals for what they want to accomplish and when. Study Smart allows users to create an account and begin creating learning goals right away. For each goal, learners can create and schedule study sessions, vieweable on a monthly, weekly, or daily planner while seeing an overview of what they have accomplished.
+✏️ Add, edit, and delete study tasks or subjects
 
-Head to the live application for [Study Smart](https://vast-temple-43715.herokuapp.com/), and sign up to take start scheduling your learning!
+⏰ Set reminders or due dates for assignments
 
-## Run Locally 🏃🏿‍♀️
+📅 View your study schedule by day or week
 
-Clone this repository and navigate into the study-smart directory.
+✅ Mark tasks as completed
 
-```bash
-git clone git@github.com:LiVinson/study-smart.git
-cd study-smart
-```
+💾 Data saved locally (or to the cloud, if you implemented that)
 
-Install all of the dependencies listed in the package.json
+🛠️ Technologies Used
 
-```node
-yarn add
-```
+Frontend: HTML, CSS, JavaScript
 
-Open the application using live server
+Backend: Node.js / Python / PHP (depending on what you used)
 
-```bash
-yarn start
-```
+Database: SQLite / MySQL / Firebase / LocalStorage
 
-## Tools and Technology 💻
+Tools: Visual Studio Code, Git, GitHub
 
-* React.js
-* React Router
-* React Bootstrap
-* Express
-* MongoDB
-* Mongoose
-* Node.js
-* Passport
-* Moment.js
+🚀 Getting Started
+1. Clone the repository
+git clone https://github.com/<Mr-investor>/study-planner.git
 
-## Contributions 🤝🏾
+2. Navigate into the project folder
+cd study-planner
 
-I am not open to accepting pull requests at this time, but feel free to fork the repository to make changes on your own.
+3. Install dependencies (if any)
+npm install
 
-## License 🔓
 
-This project is licensed under the [MIT license](https://github.com/LiVinson/study-smart/blob/master/LICENSE).
+or
+
+pip install -r requirements.txt
+
+4. Run the project
+
+npm start
+
+📖 How to Use
+
+Add your subjects or tasks for the week.
+
+Set study goals and time slots.
+
+Track your progress and stay organized.
+
+Mark tasks as completed when done!
 

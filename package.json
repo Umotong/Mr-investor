@@ -1,5 +1,5 @@
 {
-  "name": "study-smart",
+  "name": "Study Planner",
   "version": "1.0.0",
   "description": "An application to help students and learners of all kinds structure their study habits with SMART goals and scheduled study sessions.",
   "main": "index.js",
